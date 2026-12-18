@@ -44,7 +44,7 @@ Diplom_QA/
 
 ### 1. Клонирование и виртуальное окружение
 
-git clone [https://github.com](https://github.com/gofflove00-cloud/diplom_QA)
+git clone [https://github.com/gofflove00-cloud/diplom_QA)](https://github.com/gofflove00-cloud/diplom_QA)
 cd Diplom_QA
 python -m venv .venv
 
